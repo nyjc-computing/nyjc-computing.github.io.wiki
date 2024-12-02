@@ -16,3 +16,4 @@ To contribute to this page, contact [Mr Ng](https://github.com/ngjunsiang) to be
 
 1. See project issues for places that need help.
 2. Suggest any improvements by creating a new issue for discussion (apply the **question** label).
+3. Issues tagged **good first issue** are a good way to get yourself eased into the development process.
