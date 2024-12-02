@@ -1,12 +1,12 @@
 To contribute to this page, contact [Mr Ng](https://github.com/ngjunsiang) to be added as a collaborator.
 
-## Workflow
+## Commit workflow
 
 1. Clone the repository url: https://github.com/nyjc-computing/nyjc-computing.github.io.git in VSCode, or use a Codespace (requires verification through [Github Education](https://github.com/education/students) for free access).
-2. Commit and push any changes to a separate branch.
-3. Make a pull request.
+2. Commit and push any changes to a separate branch; name the branch `issue-XXX` where `XXX` is the issue number.
+3. Make a pull request to `content` or `dev` depending on the nature of the change.
 
-## Development
+## Building the site locally
 
 1. Make changes.
 2. Run the following command: `bundle exec jekyll serve`
