@@ -5,3 +5,9 @@ To contribute to this page, contact [Mr Ng](https://github.com/ngjunsiang) to be
 1. Clone the repository url: https://github.com/nyjc-computing/nyjc-computing.github.io.git in VSCode, or use a Codespace (requires verification through [Github Education](https://github.com/education/students) for free access).
 2. Commit and push any changes to a separate branch.
 3. Make a pull request.
+
+## Development
+
+1. Make changes.
+2. Run the following command: `bundle exec jekyll serve`
+3. It should provide a local URL for browsing site contents. In Codespaces, this will also open a webview.
