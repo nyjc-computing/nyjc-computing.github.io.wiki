@@ -11,3 +11,8 @@ To contribute to this page, contact [Mr Ng](https://github.com/ngjunsiang) to be
 1. Make changes.
 2. Run the following command: `bundle exec jekyll serve`
 3. It should provide a local URL (default: `http://localhost:4000/`) for browsing site contents. In Codespaces, this will also open a webview.
+
+## What to contribute?
+
+1. See project issues for places that need help.
+2. Suggest any improvements by creating a new issue for discussion (apply the **question** label).
