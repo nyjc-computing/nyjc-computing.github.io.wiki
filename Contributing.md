@@ -5,6 +5,7 @@ To contribute to this page, contact [Mr Ng](https://github.com/ngjunsiang) to be
 1. Clone the repository url: https://github.com/nyjc-computing/nyjc-computing.github.io.git in VSCode, or use a Codespace (requires verification through [Github Education](https://github.com/education/students) for free access).
 2. Commit and push any changes to a separate branch; name the branch `issue-XXX` where `XXX` is the issue number.
    - If an issue doesn't exist for the task you are working on, create one first. This facilitates discussion and pull request tagging.
+   - The issue page has a link to "**Create a branch** for this issue", use it.
 3. Make a pull request to `content` or `dev` depending on the nature of the change:
    - **For content edits** (e.g., Markdown updates):  
      - **Branch Name**: `issue-XXX`  
