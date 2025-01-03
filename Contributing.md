@@ -22,6 +22,14 @@ To contribute to this page, contact [Mr Ng](https://github.com/ngjunsiang) to be
    - You may need to run `bundle install` to install project dependencies first.
 3. It should provide a local URL (default: `http://localhost:4000/`) for browsing site contents. In Codespaces, this will also open a webview.
 
+## Existing Automations
+
+Automations have been set up that you should be aware of:
+
+1. **Integration test**: Every pull request to `content` or `dev` branches will trigger a build script (`bundle exec jekyll build`) that checks if the site can be built. IF this test fails, the pull request should not be approved until the problem is resolved.
+2. **Deployment**: Every approved pull request to `main` triggers the deployment process: Github Actions will build the site, then deploy the rendered pages.
+3. **Downstream branch synchronisation**: Whenever `main` is updated, a workflow is triggered to synchronise changes from it to `content` and `dev`. This aims to ensure that `content` and `dev` do not become outdated. This is not done for your own respective branches, so be sure to merge changes from `content` and `dev` to your own feature branches.
+
 ## What to contribute?
 
 1. See project issues for places that need help.
